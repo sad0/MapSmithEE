@@ -95,3 +95,7 @@ The editor's preview models (`static/camp3d/models/`, 118 MB) are not in the rep
 
 The area editor (WED walls, ARE regions, actors, maps of existing areas) is in the code but hidden in this release:
 it is not reliable enough yet.
+
+## Support
+
+Everything here is free and stays free. If you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/johnsad0) ☕ A tip gives no perks: no early access, no exclusive builds or features.
